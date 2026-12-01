@@ -1,14 +1,14 @@
 # 👋 Olá, eu sou o Alessandro Meneses Duarte
 
 🎓 Estudante de **Ciência da Computação** (5º período)  
-💻 Desenvolvedor em formação, com foco em **Python, JavaScript, Java** e **lógica de programação**  
+💻 Desenvolvedor em formação, com foco em **TypeScript, NestJS, Python, JavaScript, SQL** e **lógica de programação**  
 🚀 Buscando oportunidades para crescer e atuar profissionalmente na área de **Desenvolvimento de Software**
 
 ---
 
 ## 🧠 Sobre mim
 - Técnico em Informática formado
-- Experiência como **Jovem Aprendiz na CentralIT**
+- Experiência como **Estagiario na SEMOB**
 - Boa comunicação, organização e foco em produtividade
 - Interesse em criar soluções tecnológicas práticas e eficientes
 
@@ -27,7 +27,7 @@
   <img align="center" alt="Java" height="40" width="40"
        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
   <img align="center" alt="Git" height="40" width="40"
-       src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg"/>
+       src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nestjs-original-.svg"/>
 </div>
 
 ---
@@ -36,7 +36,7 @@
 - Lógica de Programação
 - Programação Orientada a Objetos
 - Desenvolvimento Front-end
-- Noções de Back-end (Node.js)
+- Noções de Back-end (Nestjs)
 
 ---
 
